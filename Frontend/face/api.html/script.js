@@ -1,0 +1,3 @@
+function fetchApiData() {
+    fetch('')
+}

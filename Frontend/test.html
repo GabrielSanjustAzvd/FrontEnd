@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Texto Rich</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="editor-container">
+        <div class="toolbar">
+            <button class="btn" onclick="formatText('bold')">B</button>
+            <button class="btn" onclick="formatText('italic')">I</button>
+            <button class="btn" onclick="formatText('underline')">U</button>
+            <button class="btn" onclick="formatText('strikeThrough')">S</button>
+            <button class="btn" onclick="formatText('justifyLeft')">Esquerda</button>
+            <button class="btn" onclick="formatText('justifyCenter')">Centro</button>
+            <button class="btn" onclick="formatText('justifyRight')">Direita</button>
+        </div>
+        <div class="editor" contenteditable="true">
+            Comece a digitar seu texto aqui...
+        </div>
+    </div>
+
+    <script src="script.js">
+        function formatText(command) {
+    document.execCommand(command, false, null);
+}
+    </script>
+</body>
+</html>
